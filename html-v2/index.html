@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>v2 军检驾驶舱 1:1 HTML Restore</title>
+    <link rel="icon" href="data:," />
+    <style>
+      :root {
+        color-scheme: dark;
+        --page-bg: #05080d;
+        --chrome: #0b1620;
+        --chrome-line: #1d7f9e;
+        --text: #e9fbff;
+        --muted: #8ab6c5;
+        --accent: #18d9ff;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        min-height: 100%;
+        background: var(--page-bg);
+        color: var(--text);
+        font-family: "IBM Plex Mono", "PingFang SC", "Microsoft YaHei", sans-serif;
+      }
+
+      body.capture {
+        width: var(--capture-w);
+        height: var(--capture-h);
+        overflow: hidden;
+        background: #000;
+      }
+
+      body.gallery {
+        padding: 24px;
+      }
+
+      .topbar {
+        width: min(1672px, calc(100vw - 48px));
+        margin: 0 auto 20px;
+        display: flex;
+        align-items: end;
+        justify-content: space-between;
+        gap: 18px;
+      }
+
+      .topbar h1 {
+        margin: 0;
+        font-size: 20px;
+        line-height: 1.2;
+        font-weight: 900;
+      }
+
+      .topbar p {
+        margin: 6px 0 0;
+        color: var(--muted);
+        font-size: 12px;
+        font-weight: 800;
+      }
+
+      .topbar a,
+      .node-bar a {
+        color: var(--accent);
+        text-decoration: none;
+      }
+
+      .gallery-list {
+        display: grid;
+        justify-content: center;
+        gap: 28px;
+      }
+
+      .node-card {
+        width: min(var(--node-w), calc(100vw - 48px));
+        background: var(--chrome);
+        border: 1px solid #17384a;
+      }
+
+      .node-bar {
+        min-height: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        padding: 0 14px;
+        border-bottom: 1px solid #17384a;
+        color: var(--muted);
+        font-size: 12px;
+        font-weight: 800;
+      }
+
+      .restore-root,
+      .pen-node {
+        position: absolute;
+        left: 0;
+        top: 0;
+      }
+
+      .restore-root {
+        position: relative;
+        overflow: hidden;
+        isolation: isolate;
+        background: #02070d;
+        transform-origin: top left;
+      }
+
+      body.capture .restore-root {
+        position: absolute;
+      }
+
+      .pen-node {
+        letter-spacing: 0;
+      }
+
+      .pen-frame,
+      .pen-rectangle {
+        overflow: visible;
+      }
+
+      .pen-text {
+        margin: 0;
+        white-space: pre-wrap;
+        overflow: hidden;
+        -webkit-font-smoothing: antialiased;
+        text-rendering: geometricPrecision;
+      }
+
+      .pen-svg {
+        overflow: visible;
+      }
+    </style>
+  </head>
+  <body>
+    <script src="./pen-data.js"></script>
+    <script src="./renderer.js"></script>
+  </body>
+</html>
