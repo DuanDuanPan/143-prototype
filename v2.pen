@@ -1,0 +1,320 @@
+{
+  "version": "2.11",
+  "children": [
+    {
+      "type": "rectangle",
+      "id": "EjDEg",
+      "x": -6,
+      "y": -278,
+      "fill": {
+        "type": "image",
+        "enabled": true,
+        "url": "images/ChatGPT%20Image%202026%E5%B9%B45%E6%9C%8810%E6%97%A5%2016_26_04.png",
+        "mode": "fill"
+      },
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "type": "frame",
+      "id": "iB6R3",
+      "x": -6,
+      "y": -278,
+      "name": "Measurement Guides / EjDEg 16_26_04",
+      "clip": true,
+      "width": 1672,
+      "height": 941,
+      "fill": "#00000000",
+      "layout": "none",
+      "children": [
+        {
+          "type": "path",
+          "id": "kbJLJ",
+          "x": 0,
+          "y": 0,
+          "name": "outer polygon / central main panel",
+          "geometry": "M247 160l1181 0 16 36-12 430-15 17-1159 0-20-15 0-440z",
+          "viewBox": [
+            0,
+            0,
+            1672,
+            941
+          ],
+          "fill": "#00000000",
+          "width": 1672,
+          "height": 941,
+          "stroke": {
+            "thickness": 2,
+            "fill": "#00C8FFFF"
+          }
+        },
+        {
+          "type": "rectangle",
+          "id": "c9MC42",
+          "x": 270,
+          "y": 188,
+          "name": "safe content rect / central main panel",
+          "fill": "#00C8FF14",
+          "width": 1132,
+          "height": 390,
+          "stroke": {
+            "thickness": 2,
+            "fill": "#22C55EFF"
+          }
+        },
+        {
+          "type": "path",
+          "id": "nT79J",
+          "x": 0,
+          "y": 0,
+          "name": "outer polygon / bottom progress panel",
+          "geometry": "M225 646l1222 0 13 139-20 20-1203 0-17-20 0-117z",
+          "viewBox": [
+            0,
+            0,
+            1672,
+            941
+          ],
+          "fill": "#00000000",
+          "width": 1672,
+          "height": 941,
+          "stroke": {
+            "thickness": 2,
+            "fill": "#00C8FFFF"
+          }
+        },
+        {
+          "type": "rectangle",
+          "id": "rdwbl",
+          "x": 250,
+          "y": 670,
+          "name": "safe content rect / bottom progress panel",
+          "fill": "#FFC22A18",
+          "width": 1170,
+          "height": 100,
+          "stroke": {
+            "thickness": 2,
+            "fill": "#FFC22AFF"
+          }
+        },
+        {
+          "type": "path",
+          "id": "S6KHX9",
+          "x": 0,
+          "y": 0,
+          "name": "outer polygon / left vertical panel",
+          "geometry": "M62 274l131 0 20 26-15 320-141 0-14-20 0-300z",
+          "viewBox": [
+            0,
+            0,
+            1672,
+            941
+          ],
+          "fill": "#00000000",
+          "width": 1672,
+          "height": 941,
+          "stroke": {
+            "thickness": 2,
+            "fill": "#00C8FFFF"
+          }
+        },
+        {
+          "type": "rectangle",
+          "id": "EGBrP",
+          "x": 72,
+          "y": 306,
+          "name": "safe content rect / left vertical panel",
+          "fill": "#22C55E14",
+          "width": 110,
+          "height": 286,
+          "stroke": {
+            "thickness": 2,
+            "fill": "#22C55EFF"
+          }
+        },
+        {
+          "type": "path",
+          "id": "B4uRM",
+          "x": 0,
+          "y": 0,
+          "name": "outer polygon / right vertical panel",
+          "geometry": "M1470 274l135 0 23 28-18 318-142 0-13-20 0-300z",
+          "viewBox": [
+            0,
+            0,
+            1672,
+            941
+          ],
+          "fill": "#00000000",
+          "width": 1672,
+          "height": 941,
+          "stroke": {
+            "thickness": 2,
+            "fill": "#00C8FFFF"
+          }
+        },
+        {
+          "type": "rectangle",
+          "id": "ZusfU",
+          "x": 1485,
+          "y": 306,
+          "name": "safe content rect / right vertical panel",
+          "fill": "#22C55E14",
+          "width": 110,
+          "height": 286,
+          "stroke": {
+            "thickness": 2,
+            "fill": "#22C55EFF"
+          }
+        },
+        {
+          "type": "path",
+          "id": "wd3tw",
+          "x": 0,
+          "y": 0,
+          "name": "outer polygon / top left header",
+          "geometry": "M283 68l299 0 14 73-17 15-321 0-14-36z",
+          "viewBox": [
+            0,
+            0,
+            1672,
+            941
+          ],
+          "fill": "#00000000",
+          "width": 1672,
+          "height": 941,
+          "stroke": {
+            "thickness": 2,
+            "fill": "#00C8FFFF"
+          }
+        },
+        {
+          "type": "rectangle",
+          "id": "b4fbrK",
+          "x": 290,
+          "y": 82,
+          "name": "safe content rect / top left header",
+          "fill": "#22C55E14",
+          "width": 265,
+          "height": 55,
+          "stroke": {
+            "thickness": 2,
+            "fill": "#22C55EFF"
+          }
+        },
+        {
+          "type": "path",
+          "id": "stPBJ",
+          "x": 0,
+          "y": 0,
+          "name": "outer polygon / top center header",
+          "geometry": "M606 64l466 0 26 78-20 14-480 0 0-81z",
+          "viewBox": [
+            0,
+            0,
+            1672,
+            941
+          ],
+          "fill": "#00000000",
+          "width": 1672,
+          "height": 941,
+          "stroke": {
+            "thickness": 2,
+            "fill": "#00C8FFFF"
+          }
+        },
+        {
+          "type": "rectangle",
+          "id": "MU7tQ",
+          "x": 635,
+          "y": 82,
+          "name": "safe content rect / top center header",
+          "fill": "#22C55E14",
+          "width": 400,
+          "height": 55,
+          "stroke": {
+            "thickness": 2,
+            "fill": "#22C55EFF"
+          }
+        },
+        {
+          "type": "path",
+          "id": "V2xnmM",
+          "x": 0,
+          "y": 0,
+          "name": "outer polygon / top right header",
+          "geometry": "M1092 69l282 0 44 51-4 22-319 14-10-81z",
+          "viewBox": [
+            0,
+            0,
+            1672,
+            941
+          ],
+          "fill": "#00000000",
+          "width": 1672,
+          "height": 941,
+          "stroke": {
+            "thickness": 2,
+            "fill": "#00C8FFFF"
+          }
+        },
+        {
+          "type": "rectangle",
+          "id": "iWQ2x",
+          "x": 1130,
+          "y": 82,
+          "name": "safe content rect / top right header",
+          "fill": "#22C55E14",
+          "width": 250,
+          "height": 55,
+          "stroke": {
+            "thickness": 2,
+            "fill": "#22C55EFF"
+          }
+        },
+        {
+          "type": "text",
+          "id": "SCu1M",
+          "x": 270,
+          "y": 168,
+          "name": "measurement label main",
+          "fill": "#79FFE2",
+          "content": "main safe 270,188 1132x390",
+          "fontFamily": "IBM Plex Mono",
+          "fontSize": 12,
+          "fontWeight": "700"
+        },
+        {
+          "type": "text",
+          "id": "JhbLV",
+          "x": 250,
+          "y": 650,
+          "name": "measurement label bottom",
+          "fill": "#FFD45A",
+          "content": "bottom safe 250,670 1170x100",
+          "fontFamily": "IBM Plex Mono",
+          "fontSize": 12,
+          "fontWeight": "700"
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "bg-deep": {
+      "type": "color",
+      "value": "#020A12"
+    },
+    "cockpit-amber": {
+      "type": "color",
+      "value": "#FFB22E"
+    },
+    "cockpit-cyan": {
+      "type": "color",
+      "value": "#00C8FF"
+    },
+    "panel-glass": {
+      "type": "color",
+      "value": "#061D2E"
+    }
+  }
+}
